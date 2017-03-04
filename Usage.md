@@ -1,6 +1,6 @@
 # VersionAPI - Usage
 
-To use VersionAPI you have to add the jar from [Spigot](https://www.spigotmc.org/resources/api-uuidmethods.26618/) to your Buildpath. After adding the jar you can add the Methods from this wiki to your source.
+To use VersionAPI you have to add the jar from [Spigot](https://www.spigotmc.org/resources/versionapi.37270/) to your Buildpath. After adding the jar you can add the Methods from this wiki to your source.
 
 ## Default-Methods
 
