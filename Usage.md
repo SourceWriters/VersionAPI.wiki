@@ -4,6 +4,15 @@ To use VersionAPI you have to add the jar from [Spigot](https://www.spigotmc.org
 
 ## Default-Methods
 
+### getPing
+Gets the ping of an connected player
+```java
+//Player p = Player you want to ping
+Player p = Bukkit.getPlayerExact("YellowPhoenix18");
+//ping Player
+int ping = VersionUtils.getPing(p);
+```
+
 ### InstantRespawn
 Let a player instantly respawn if he is dead
 ```java
